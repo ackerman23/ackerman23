@@ -19,8 +19,7 @@
 
 - **Student Research Assistant** at **Space Informatics and Satellite Systems (SISAT)**, JMU Würzburg — developing software and supporting research experiments on **on-board AI integration** and distributed/federated learning for satellite systems.
 - **M.Sc. Satellite Technology (3rd Semester)** — *Focus: Advanced Space Systems* (Elite Network of Bavaria), Julius-Maximilians-Universität Würzburg.
-- **AI Engineer (Part-time)** at **Bosch Rexroth AG** — building LLM applications, MCP integrations, and Python/FastAPI backend services.
-- Background in **Software Engineering** and applied AI, focused on building reliable, verifiable software for spacecraft operations, orbital mechanics, and intelligent space systems.
+- **AI Engineer (Part-time)** at **Bosch Rexroth AG** — building LLM applications and MCP integrations.
 
 ---
 
