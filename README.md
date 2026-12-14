@@ -10,6 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jihad_Jad_Garti-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jihad-garti-a39677219/)
 [![Email](https://img.shields.io/badge/Email-jihad.garti2%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jihad.garti2@gmail.com)
+[![Website](https://img.shields.io/badge/Portfolio-jgarti.dev-1F2937?style=for-the-badge&logo=vercel&logoColor=white)](https://jgarti.dev)
 
 </div>
 
